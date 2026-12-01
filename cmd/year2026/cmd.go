@@ -1,0 +1,26 @@
+package year2026
+
+import (
+	"fmt"
+	"os"
+
+	"github.com/idokendo/aoc/cmd/year2026/day1"
+	"github.com/spf13/cobra"
+)
+
+var Cmd = &cobra.Command{
+	Use:   "2026",
+	Short: "2026",
+	Long:  "2026",
+}
+
+func execute() {
+	if err := Cmd.Execute(); err != nil {
+		fmt.Fprintln(os.Stderr, err)
+		os.Exit(1)
+	}
+}
+
+func init() {
+	Cmd.AddCommand(day1.Cmd)
+}

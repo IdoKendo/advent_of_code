@@ -10,6 +10,7 @@ import (
 
 	"github.com/idokendo/aoc/cmd/year2024"
 	"github.com/idokendo/aoc/cmd/year2025"
+	"github.com/idokendo/aoc/cmd/year2026"
 	"github.com/idokendo/aoc/templates"
 	"github.com/spf13/cobra"
 )
@@ -201,4 +202,5 @@ func init() {
 	rootCmd.AddCommand(bootstrapCmd)
 	rootCmd.AddCommand(year2024.Cmd)
 	rootCmd.AddCommand(year2025.Cmd)
+	rootCmd.AddCommand(year2026.Cmd)
 }
